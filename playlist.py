@@ -18,11 +18,36 @@ class Playlist:
         seconds = total_seconds % 60
         print(f"{minutes}:{seconds}")
 
-    def find_by_artist(self, artist):
-    
+    def find_by_artist(self, artist_name):
+        found = False
+        print("Songs by" + artist_name + ":")
+        for song in self.songs:
+            if song.artist == arttist_name:
+                print(song.title)
+                found = True
+            if found = False:
+                print("Sorry, that artists is not on the playlist.")
+   
     def print_playlist(self):
+        print(self.name.upper())
+        print("-" * 27)
+        for song in self.songs:
+            print(f"{song.title},{song.artist}")
+    
+    def load_songs(self, filename):
+        file = open(filename, "r")
+        file.readline()
+        for line in file:
+            clean_line = line.strip()
+            parts = clean.line.split(",")
+        if len(parts) == 3:
+            title = parts[0]
+            artist = parts[1]
+            duration = int(parts[2])
+        new_song1 = Song(Love, Keyisha cole, 420)
+        self.add_song(new_song)
 
-    def load_songs(self):
+        file.close()
         
 
 
