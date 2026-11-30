@@ -20,13 +20,23 @@ class Order:
 
 
     def calculate_total(self, receipt):
-        
+        subtotal = sum(item.price for item in self.reciept)
+        tax = self.calculate_taxes()
+        return total + tax
         
 
 
 
     def print_receipt():
-
+        print("CROSSROAD'S CAFE")
+        print("-" * 16)
+        for item in self.reciept:
+            print(f"{item.name}: {item.price}")
+        print("-" * 16)
+        print(f"taxes: {self.calculate_taxes()}")
+        print("-" * 16)
+        print(f"Total: {self.calculate_taxes()}")
+        
     def main():
    
     menu = [
